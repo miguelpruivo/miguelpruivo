@@ -1,16 +1,3 @@
-### Hi there 👋
-
-### I'm Miguel, a passionate Mobile Developer currently mostly working with Flutter.
-
-- 👨‍💻  I'm a **Mobile Engineer**.
-- 🔭  I’m currently working at [Hypnotic](https://hypnotic.pt/).
-- 📖  As an always learner, I'm curious to learn a bit of everything.
-- ⭐️  I collaborate to multiple portuguese recognized open-source projects.
-- 💙  I enjoy [creating](https://pub.dev/publishers/miguelruivo.com/packages) and contributing to multiple Flutter plugins.
-- 📫  How to reach me: [Email](mailto:sussurro-alqueire0x@icloud.com)
-- 😄  Pronouns: He/His
-- 🤫  Fun fact: my favorite languages are system level ones (such as C and C++), however, I hardly work with them on my daily basis.
-
 **Languages and Tools:**  
 
 <code><img height="24" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png"></code>
